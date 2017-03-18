@@ -3,8 +3,8 @@ mzDesktop is provided as a Python code package and as a self-contained [py2exe](
 ### Install Using Python
 
 To run the mzDesktop GUI environment using a pre-existing version of Python, you must first install the software packages that it requires in order to run:
-* [wxPython](https://wxpython.org/)
-* [The Multiplierz library](github.com/maxalex/multiplierz)
+* [wxPython](https://wxpython.org/) 
+* [The Multiplierz library](github.com/maxalex/multiplierz) Download the wheel package from the [multiplierz SourceForge page](https://sourceforge.net/projects/multiplierz/files/multiplierz/multiplierz/).
 
 Once this is installed, [clone the mzDesktop repository](https://help.github.com/articles/cloning-a-repository/) to a convenient directory on your own computer.  To run mzDesktop, just execute mzDesktop.py in the base mzDesktop directory.
 
