@@ -4,3 +4,15 @@ Welcome to the mzDesktop wiki!  This is still under construction, but will very 
 ***
 Contents
 * [Installation & Troubleshooting](https://github.com/MaxAlex/mzDesktop/wiki/Installation)
+* Database Search Interfaces:
+    * [Mascot](https://github.com/MaxAlex/mzDesktop/wiki/Mascot_interface)
+    * [Comet](https://github.com/MaxAlex/mzDesktop/wiki/Comet_Interface)
+    * [Tandem](https://github.com/MaxAlex/mzDesktop/wiki/Tandem_Interface)
+* [The MS-MS Viewer](https://github.com/MaxAlex/mzDesktop/wiki/MS_MS_Viewer)
+* [mzTransform and Charge Deconvolution](https://github.com/MaxAlex/mzDesktop/wiki/mztransform)
+* [MGF Tab](https://github.com/MaxAlex/mzDesktop/wiki/mgf_tools)
+* [FASTA Tab](https://github.com/MaxAlex/mzDesktop/wiki/fasta_tools)
+* [Peptide Tab](https://github.com/MaxAlex/mzDesktop/wiki/peptide_tools)
+* [Spectrum Tab](https://github.com/MaxAlex/mzDesktop/wiki/spectrum_tools)
+* [Isotope Tab](https://github.com/MaxAlex/mzDesktop/wiki/isotopic_dist)
+* [Other Tools](https://github.com/MaxAlex/mzDesktop/wiki/miscellanious)
