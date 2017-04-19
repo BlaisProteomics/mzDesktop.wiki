@@ -1,0 +1,19 @@
+Mascot Generic Format (MGF) files are a convenient input format to most database search engines, and are both human-readable and trivially editable.  A typical proteomic analysis pipeline will include a step where MS2 data is extracted from the native instrument data file into an MGF file, and potentially multiple steps where this MGF file is subjected to pre-processing in order to clarify ions of interest to the database search step.  Both procedures are enabled by the [Multiplierz MGF module](https://github.com/MaxAlex/multiplierz/wiki/MGF), the key capabilities of which are also provided by the MGF Tools mzDesktop tab.
+
+The tab has two sections; MGF extraction and spectral pre-processing functions.
+
+### Convert Data To MGF
+This converts a native instrument format in a supported data type (in the Input field, which can be .RAW, .WIFF, etc) into an MGF file, by copying out MS2 spectra with the necessary meta-data (precursor mass and, if possible, charge state.)  The extraction algorithm will attempt several methods to determine the precursor peptide mass, but if these fail that spectrum will be omitted from the results (a spectrum without a PEPMASS value is invalid in the MGF specifications, as most database search engines rely on the mass to reduce the peptide search space to a tractable size.)
+The 'Extract Scan Type' allows spectra generated from a specified detection mode to be extracted without the rest of the MS2 data; this enables the extraction of several MGF files, one for each detector type in a multi-mode MS run, which can then be processed and searched via separate processes adapted to each type.
+'Centroid Spectra', if checked, causes all spectra in the file to be centroided (if they aren't already centroided in the instrument data) before being written to MGF.  This vastly reduces the file size and is typically a necessary step before other processing, so this is recommended in most cases.
+
+### Process MGF Spectra
+This applies a sequence of selected spectral processing functions to a specified MGF file, writing the results to a new MGF file.  Experimenting with different data processing steps is important for achieving optimal results for a new experimental procedure; different instruments or analytes will produce varying kinds of noise, contaminants, and fragmentation patterns, which can be compensated for by the appropriate processing steps.
+The provided processes can be applied in any combination or any order.  Check the 'Use' boxes for each desired algorithm and set the step number for each; each algorithm will be applied to each spectrum in order of least to greatest step.
+
+* Reduce Charge: This algorithm attempts to determine the charge state of fragment ions by matching fragment peaks with their co-isotopic peaks; when this can be identified, the original set of isotopic peaks is removed and replaced with a charge-reduced (charge 1) peak.  This often improves database search scores and allows the spectra to be searched in a single-charge mode; however, it isonly effective on scans taken with <0.01Da mz accuracy.
+* Top N Peaks: This filter takes the most intense peaks in each spectrum and discards the rest.
+* Exclude Radius: Based on a filtration technique used by the OMSSA database search tool; peaks are chosen in order of greatest-to-least intensity, and in each case surrounding peaks within a given range (the 'radius') are discarded.
+* Signal To Noise: This filter removes the least intense peaks from a given scan until the signal-to-noise ratio of all peaks in the scan is at least as high as the specified threshold.
+* Intensity Threshold: This filter removes all peaks in each scan below the specified intensity threshold.
+* MZ Range: This filters out all peaks in the spectrum beyond a certainMZ range (e.g., '500-2000'.)
