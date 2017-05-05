@@ -16,4 +16,3 @@ Contents
 * [FASTA Tab](https://github.com/MaxAlex/mzDesktop/wiki/fasta_tools)
 * [Peptide Tab](https://github.com/MaxAlex/mzDesktop/wiki/peptide_tools)
 * [Isotope Tab](https://github.com/MaxAlex/mzDesktop/wiki/isotopic_dist)
-* [Other Tools](https://github.com/MaxAlex/mzDesktop/wiki/miscellanious)
