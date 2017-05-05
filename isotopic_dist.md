@@ -1,0 +1,1 @@
+The isotope distribution tab is a simple isotopic envelope calculator/visualizer.  Enter a chemical formula (e.g, 'C18O10H24') or peptide sequence (e.g., "AGGRLMILGGKIR") into the field at top and press **Calculate**.  A plot of the calculated isotopic envelope, along with the numerical intensities of each peak, will be displayed.
