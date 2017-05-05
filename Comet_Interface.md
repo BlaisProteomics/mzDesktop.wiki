@@ -1,4 +1,4 @@
-The mzDesktop provides a GUI interface to the [Comet database search engine](http://comet-ms.sourceforge.net/), which produces Multiplierz-compatible PSM result tables.
+mzDesktop provides a GUI interface to the [Comet database search engine](http://comet-ms.sourceforge.net/), which produces Multiplierz-compatible PSM result tables.
 
 ### Setup
 Before using Comet with Multiplierz, you must tell Multiplierz where your copy of Comet is located (if you do not have Comet, it can be downloaded at the link above.)  Open the File->Preferences dialog and go to the **Comet and Tandem Paths** tab; click **Browse** on the **Path To Comet Executable** field and select the executable Comet file.
