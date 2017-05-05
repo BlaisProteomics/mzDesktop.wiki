@@ -16,7 +16,7 @@ Go to File->Preferences in the main mzDesktop window and select the Mascot Serve
 * **Error Tolerant Search** : When enabled, Mascot will survey spectra for an array of unspecified variable modifications.  This setting substantially expands the search space, however, and will cause the search session to take substantially longer.
 * **Fixed Modifications** : Chemical modifications that are present on every instance of the corresponding amino acids.  A PSM for a modified peptide will not mention fixed modifications, but they are listed on the "Mascot Header" sheet, if one is produced.
 * **Variable Modifications** : Chemical modifications that may or may not be present on the corresponding amino acids.
-* **Quantitation* : A chemical labeling scheme that is being used for peptide quantification.  This enforces special rules related to the labeling scheme- e.g., SILAC modifications that work like variable modifications except that either all or no K and R sites are labelled in a given peptide.
+* **Quantitation** : A chemical labeling scheme that is being used for peptide quantification.  This enforces special rules related to the labeling scheme- e.g., SILAC modifications that work like variable modifications except that either all or no K and R sites are labelled in a given peptide.
 * **Precursor Tol** : The mass accuracy of the precursor mass determined from the MS1.  Units can be in parts-per-million (ppm), percent (%), Daltons (Da), or milli-mass units (mmu.)
 * **Fragment Tol** : The mass accuracy of ions reported in the MS2.  Units can be likewise.
 * **Default Charge** : The charge(s) to assume for spectra where the precursor charge could not be determined, or was not recorded.
