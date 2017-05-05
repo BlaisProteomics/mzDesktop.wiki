@@ -1,0 +1,13 @@
+mzDesktop has two utilities for intact protein charge deconvolution plotting; the Charge Transform tab and the mzTransform utility.  Both are powered by the same charge deconvolution algorithm; the Charge Transform tab is designed for quick iterative testing of hypotheses and parameters, while mzTransform includes the ability to quickly run batches of charge deconvolution jobs.  A typical workflow would be to use the Charge Transform tab on one of a set of intact protein data files, to determine appropriate parameters to fully deconvolute a given sample type, and then to set up a mzTransform session to produce deconvolution reports for the whole data file set.
+
+### Settings
+These settings are common between the Charge Transform tab and mzTransform.  Note that, in the Charge Transform tab, if the "Mann Algorithm" option is selected, these options do not apply.
+
+* **M/Z Range** : This is the spectrum range that will be considered when performing the charge transform; all peaks beyond this range are disregarded (the output peaks will, of course, generally still be outside of this range.)
+* **Mass Range** : This is the range of possible analytes that will be considered.  Hypothetical masses outside of this range will be considered noise.
+* **Maximum Species** : The maximum number of analyte molecules that will be found in the data.
+* **Peak Removal Width** : As part of noise-reduction, when a spectral peak is identified, all peaks around it in a given M/Z interval are removed; this is the size of the removal window.
+* **Peaks Required** : This many peaks must be attributed to a hypothetical analyte for that analyte to be considered a "real" hit and written into the output.
+* **Peak-Finding Iterations** : Once a set of analytes are found and the peaks that they are responsible for are removed from the data, additional passes can be performed to attempt to identify additional analytes that may have been masked by the previous set.
+* **RT Window** : The input spectrum is typically averaged over a retention time range, to obtain maximally reliable data.  If this is set to 'Auto', the algorithm attempts to determine the analyte retention time range; otherwise, it can be set to a range (e.g, '20-30') to manually specify the elution time.
+* **Recalibration Slope** and **Recalibration Intercept**: Some instruments are susceptible to systematic mass errors that can be corrected for by applying a simple mathematical formula.  These options specify an m/z correction in the form `corrected_mz = original_mz * slope + intercept` which is applied to the spectrum before deconvolution is performed.
