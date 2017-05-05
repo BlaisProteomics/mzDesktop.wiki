@@ -5,6 +5,7 @@ mzDesktop is designed and tested for use with Windows 7 or later.  Some amount o
 ***
 Contents
 * [Installation & Troubleshooting](https://github.com/MaxAlex/mzDesktop/wiki/Installation)
+* [Protein Coverage](https://github.com/MaxAlex/mzDesktop/wiki/Protein_Coverage)
 * Database Search Interfaces:
     * [Mascot](https://github.com/MaxAlex/mzDesktop/wiki/Mascot_interface)
     * [Comet](https://github.com/MaxAlex/mzDesktop/wiki/Comet_Interface)
@@ -14,6 +15,5 @@ Contents
 * [MGF Tab](https://github.com/MaxAlex/mzDesktop/wiki/mgf_tools)
 * [FASTA Tab](https://github.com/MaxAlex/mzDesktop/wiki/fasta_tools)
 * [Peptide Tab](https://github.com/MaxAlex/mzDesktop/wiki/peptide_tools)
-* [Spectrum Tab](https://github.com/MaxAlex/mzDesktop/wiki/spectrum_tools)
 * [Isotope Tab](https://github.com/MaxAlex/mzDesktop/wiki/isotopic_dist)
 * [Other Tools](https://github.com/MaxAlex/mzDesktop/wiki/miscellanious)
