@@ -11,3 +11,6 @@ The other three modes use the 'Fields to Match' control, which categorizes rows 
 * Entries-in-Common Report : The inverse of the Unique-by-File report, this writes all rows of the input reports into the output *if* that row is an exemplar of a category that exists in *all* other input files.
 
 As an example of use, if the 'Peptide Sequence' and 'Variable Modifications' fields are chosen in a standard PSM report, a category corresponds to a chemically distinct peptide.  This could be useful for analyzing, e.g., results from large multi-fraction experiments; the cross-report key indicates which peptides were found in which fraction, the unique-by-file indicates which peptides localized to a single fraction, and entries-in-common (though this would be somewhat pathological) would indicate which peptides somehow came out in all fractions.
+
+### Reformat Reports
+This is a simple utility for converting from a set of supported PSM formats to the set of formats supported by mzReport.  Select input files, the input and output formats, and click 'Convert.'
