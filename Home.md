@@ -14,6 +14,6 @@ Contents
 * [mzTransform and Charge Deconvolution](https://github.com/MaxAlex/mzDesktop/wiki/mztransform)
 * [MGF Tab](https://github.com/MaxAlex/mzDesktop/wiki/mgf_tools)
 * [FASTA Tab](https://github.com/MaxAlex/mzDesktop/wiki/fasta_tools)
-* [Peptide Tab](https://github.com/MaxAlex/mzDesktop/wiki/peptide_tools)
+* [Peptide Tab](https://github.com/MaxAlex/mzDesktop/wiki/peptide_prediction)
 * [Isotope Tab](https://github.com/MaxAlex/mzDesktop/wiki/isotopic_dist)
 * [Merge, Filter and Reformat](https://github.com/MaxAlex/mzDesktop/wiki/merge_filter_reformat)
